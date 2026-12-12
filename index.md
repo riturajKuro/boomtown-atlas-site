@@ -9,4 +9,3 @@ Watch the channel on YouTube: [youtube.com/@TheBoomtownAtlas](https://www.youtub
 This site is the home page for Boomtown Atlas Publisher, a small tool the channel owner uses to upload videos to the Boomtown Atlas channel and to read the channel's own statistics through the YouTube Data API.
 
 - [Privacy policy](privacy)
-- 
